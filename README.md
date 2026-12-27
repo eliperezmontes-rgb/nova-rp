@@ -1,2 +1,2 @@
-# nova-rp
+# NØVA-RP
 Portal oficial NØVA RP
